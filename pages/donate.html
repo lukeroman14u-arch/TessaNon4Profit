@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - Tessa's Non-Profit</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>Tessa's Non-Profit</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="get-involved.html">Get Involved</a></li>
+                    <li><a href="donate.html" class="donate-btn active">Donate</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Support Our Mission</h1>
+            <p>Your donation makes a direct impact on our community</p>
+        </section>
+
+        <section class="content-section">
+            <h2>Why Give?</h2>
+            <p>Every dollar you donate helps us continue our vital work in the community. Your generous contribution directly supports our programs and services that make a real difference in people's lives.</p>
+            
+            <div class="impact-breakdown">
+                <div class="impact-item">
+                    <span class="amount">$25</span>
+                    <span class="description">Provides educational materials for 5 students</span>
+                </div>
+                <div class="impact-item">
+                    <span class="amount">$50</span>
+                    <span class="description">Supplies one family with essential resources</span>
+                </div>
+                <div class="impact-item">
+                    <span class="amount">$100</span>
+                    <span class="description">Funds a community event for 20 people</span>
+                </div>
+                <div class="impact-item">
+                    <span class="amount">$250</span>
+                    <span class="description">Supports a volunteer for one month</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>Make a Donation</h2>
+            <p>Choose a donation amount or enter a custom amount below:</p>
+
+            <div class="donation-container">
+                <div class="donation-amounts">
+                    <button class="donation-btn" data-amount="25">$25</button>
+                    <button class="donation-btn" data-amount="50">$50</button>
+                    <button class="donation-btn" data-amount="100">$100</button>
+                    <button class="donation-btn" data-amount="250">$250</button>
+                    <button class="donation-btn" data-amount="500">$500</button>
+                </div>
+
+                <form id="donationForm" class="form">
+                    <div class="form-group">
+                        <label for="donationAmount">Custom Amount ($) *</label>
+                        <input type="number" id="donationAmount" name="amount" placeholder="Enter amount" min="1" step="0.01" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="donorName">Your Name *</label>
+                        <input type="text" id="donorName" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="donorEmail">Email Address *</label>
+                        <input type="email" id="donorEmail" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="donorPhone">Phone Number</label>
+                        <input type="tel" id="donorPhone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="recurring" name="recurring">
+                            Make this a recurring monthly donation
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="donationMessage">Add a message (optional)</label>
+                        <textarea id="donationMessage" name="message" rows="3" placeholder="Tell us why you're supporting our cause..."></textarea>
+                    </div>
+
+                    <div class="terms">
+                        <label>
+                            <input type="checkbox" id="terms" name="terms" required>
+                            I agree to the donation terms and conditions
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Complete Donation</button>
+                </form>
+                <div id="donationMessage" class="form-message"></div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>Other Giving Options</h2>
+            <div class="giving-options">
+                <div class="option-card">
+                    <h3>Stock Donations</h3>
+                    <p>Interested in donating securities? We can accept stock donations for tax benefits. <a href="contact.html">Contact us</a> for more information.</p>
+                </div>
+                <div class="option-card">
+                    <h3>Planned Giving</h3>
+                    <p>Leave a lasting legacy by including us in your will or estate plan. We can provide guidance on how to structure your gift.</p>
+                </div>
+                <div class="option-card">
+                    <h3>Corporate Giving</h3>
+                    <p>Partner with us as a corporate sponsor. We offer various sponsorship levels and partnership opportunities.</p>
+                </div>
+                <div class="option-card">
+                    <h3>In-Kind Donations</h3>
+                    <p>Donate supplies, equipment, or services. <a href="contact.html">Reach out</a> to discuss what we currently need.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>Your Privacy & Tax Information</h2>
+            <p>Your privacy is important to us. All donations are secure and confidential. We are a registered 501(c)(3) non-profit organization, and all donations are tax-deductible to the extent allowed by law. You will receive a receipt for your records.</p>
+            <p><strong>Tax ID:</strong> XX-XXXXXXX</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Get Involved</h4>
+                <ul>
+                    <li><a href="get-involved.html">Volunteer</a></li>
+                    <li><a href="donate.html">Donate</a></li>
+                    <li><a href="contact.html">Partner With Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Tessa's Non-Profit. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
